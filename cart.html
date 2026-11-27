@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Корзина — SOLE</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">ТВОЯ НОВАЯ ПАРА УЖЕ ЖДЁТ</div>
+  <header>
+    <a class="logo" href="index.html">sole®</a>
+    <nav aria-label="Главное меню">
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="about.html">О нас</a>
+      <a href="contacts.html">Контакты</a>
+      <a href="cart.html" aria-current="page">Корзина</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <p class="label">ТВОИ ВЫБРАННЫЕ ПАРЫ</p>
+      <h1 class="page-title">Корзина</h1>
+      <div id="cart-items"></div>
+      <p id="cart-total" class="total" aria-live="polite"></p>
+      <p id="cart-message" role="status"></p>
+      <div class="cart-actions">
+        <button class="button sber-button" id="pay-button" data-action="pay">SberPay · демо-оплата</button>
+        <a class="button" href="catalog.html">Продолжить покупки</a>
+      </div>
+      <p class="note">Учебный магазин. Деньги не списываются, реальные заказы не отправляются.</p>
+    </section>
+  </main>
+
+  <dialog class="payment" id="payment-dialog" aria-labelledby="payment-title">
+    <p class="label">SOLE · ДЕМОНСТРАЦИЯ</p>
+    <h2 id="payment-title">SberPay</h2>
+    <div id="payment-form">
+      <p>Тестовая оплата заказа</p>
+      <p class="total" id="payment-amount"></p>
+      <p>Это имитация оплаты. Подключение к банку не выполняется, деньги не списываются.</p>
+      <button class="button sber-button" data-action="confirm">Подтвердить тестовую оплату</button>
+    </div>
+    <div id="payment-success" hidden role="status">
+      <h3>Тестовая оплата прошла!</h3>
+      <p id="paid-amount"></p>
+      <p>Деньги не списаны. Реальный заказ не создан.</p>
+    </div>
+    <form method="dialog">
+      <button class="payment-close">Закрыть</button>
+    </form>
+  </dialog>
+
+  <footer>
+    <a class="logo" href="index.html">sole®</a>
+    <p>Хорошие кроссовки. Хороший день.</p>
+    <a href="contacts.html">Контакты</a>
+    <p>© SOLE, 2026</p>
+  </footer>
+</body>
+</html>

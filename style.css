@@ -1,0 +1,288 @@
+/* Общие стили */
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: #f8f7f4;
+  color: #24231f;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+header, main, footer {
+  width: 90%;
+  max-width: 1380px;
+  margin: auto;
+}
+h1, h2, h3 {
+  line-height: 1.1;
+}
+h2 {
+  font-size: 36px;
+}
+
+/* Шапка */
+.announcement {
+  padding: 8px;
+  background: #24231f;
+  color: white;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+header, footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 25px 0;
+}
+header {
+  border-bottom: 1px solid #ddd;
+}
+.logo {
+  font-size: 42px;
+  font-weight: bold;
+  letter-spacing: -3px;
+}
+nav {
+  display: flex;
+  gap: 25px;
+}
+nav a:hover, nav a[aria-current="page"] {
+  color: #f45126;
+}
+
+/* Главный экран */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  padding: 40px 0;
+}
+h1 {
+  margin: 25px 0;
+  font-size: 70px;
+  letter-spacing: -3px;
+}
+h1 em, .rating {
+  color: #f45126;
+}
+.label {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.hero img {
+  height: 540px;
+}
+.button {
+  display: inline-block;
+  margin: 15px 0;
+  padding: 16px 28px;
+  background: #f45126;
+  color: white;
+}
+.button:hover {
+  background: #d63e18;
+}
+.rating {
+  font-size: 12px;
+}
+.benefits {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 15px 0;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Каталог */
+.section {
+  padding: 50px 0;
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px 20px;
+}
+.card img {
+  height: 250px;
+}
+.card h3 {
+  margin: 8px 0;
+  font-size: 18px;
+}
+.card p {
+  margin: 8px 0;
+  color: #777;
+  font-size: 14px;
+}
+footer {
+  border-bottom: 1px solid #ddd;
+}
+footer p {
+  color: #777;
+  font-size: 14px;
+}
+
+/* Телефон и планшет */
+@media (max-width: 900px) {
+  h1 {
+    font-size: 50px;
+  }
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .hero img {
+    height: 350px;
+  }
+  .benefits, footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .benefits {
+    gap: 0;
+  }
+  .card img {
+    height: 180px;
+  }
+  nav {
+    gap: 12px;
+    font-size: 14px;
+  }
+  h2 {
+    font-size: 28px;
+  }
+}
+
+/* Внутренние страницы */
+main {
+  min-height: 70vh;
+}
+.page-title {
+  font-size: 48px;
+  letter-spacing: -2px;
+}
+.text-page {
+  max-width: 750px;
+}
+.note {
+  margin-top: 30px;
+  color: #777;
+}
+@media (max-width: 600px) {
+  header {
+    flex-wrap: wrap;
+  }
+  nav {
+    flex-wrap: wrap;
+  }
+  .page-title {
+    font-size: 36px;
+  }
+}
+
+/* Корзина */
+.total {
+  font-size: 24px;
+  font-weight: bold;
+}
+h1 em {
+  font-style: normal;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+}
+button.button {
+  border: 0;
+}
+.button.in-cart, .sber-button {
+  background: #23854b;
+}
+.button.in-cart {
+  cursor: default;
+}
+.sber-button:hover {
+  background: #196b3a;
+}
+.sber-button:disabled {
+  background: #aaa;
+  cursor: default;
+}
+.quantity, .cart-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.card-quantity {
+  margin-bottom: 15px;
+}
+.quantity button, .remove, .payment-close {
+  padding: 8px 14px;
+  border: 1px solid #ccc;
+  background: transparent;
+}
+.quantity output {
+  min-width: 25px;
+  text-align: center;
+}
+.cart-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 25px 0;
+  border-bottom: 1px solid #ddd;
+}
+.cart-row img {
+  width: 100px;
+  height: 100px;
+}
+.cart-row h2 {
+  font-size: 22px;
+}
+.cart-row .remove {
+  margin-left: auto;
+}
+.payment {
+  width: 440px;
+  max-width: 90%;
+  max-height: 90vh;
+  overflow: auto;
+  padding: 30px;
+  border: 0;
+  border-radius: 16px;
+  background: #f8f7f4;
+}
+.payment::backdrop {
+  background: #0009;
+}
+.payment h2 {
+  color: #23854b;
+}
+[hidden] {
+  display: none !important;
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Магазин кроссовок — SOLE</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">ТВОЯ НОВАЯ ПАРА УЖЕ ЖДЁТ</div>
+  <header>
+    <a class="logo" href="index.html">sole®</a>
+    <nav aria-label="Главное меню">
+      <a href="index.html" aria-current="page">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="about.html">О нас</a>
+      <a href="contacts.html">Контакты</a>
+      <a href="cart.html">Корзина</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="label">ДЛЯ ТЕХ, КТО В ДВИЖЕНИИ</p>
+        <h1>Твой стиль.<br>Твои правила.<br><em>Твоя пара.</em></h1>
+        <p>Культовые силуэты и свежие релизы.<br>Найди кроссовки, в которых хочется идти дальше.</p>
+        <a class="button" href="catalog.html">Найти свою пару</a>
+        <p class="rating">★★★★★ · Влюбляем в кроссовки с 2019 года</p>
+      </div>
+      <img src="images/sneakers-5.jpg" alt="Красные кроссовки Nike">
+    </section>
+
+    <section class="benefits" aria-label="Наши преимущества">
+      <p><strong>Только оригинал</strong><br>Проверяем каждую пару</p>
+      <p><strong>Доставка по России</strong><br>Твоя пара уже близко</p>
+      <p><strong>14 дней на возврат</strong><br>Чтобы всё подошло</p>
+    </section>
+
+    <section class="section">
+      <p class="label">ПОПУЛЯРНЫЕ МОДЕЛИ</p>
+      <h2>Выбери свою пару</h2>
+      <p id="cart-message" role="status"></p>
+      <div class="products">
+        <article class="card">
+          <img src="images/sneakers-1.jpg" alt="Nike Air Force 1 ’07" loading="lazy">
+          <p>Nike</p>
+          <h3>Nike Air Force 1 ’07</h3>
+          <p>Классика на каждый день</p>
+          <strong>14 990 ₽</strong>
+          <button class="button" data-add="images/sneakers-1.jpg" data-price="14990">В корзину</button>
+          <div class="quantity card-quantity" hidden>
+            <button data-change="-1" aria-label="Уменьшить количество">−</button>
+            <output aria-live="polite">0</output>
+            <button data-change="1" aria-label="Увеличить количество">+</button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/sneakers-2.jpg" alt="New Balance Olive" loading="lazy">
+          <p>New Balance</p>
+          <h3>New Balance Olive</h3>
+          <p>Лёгкость в каждом шаге</p>
+          <strong>16 990 ₽</strong>
+          <button class="button" data-add="images/sneakers-2.jpg" data-price="16990">В корзину</button>
+          <div class="quantity card-quantity" hidden>
+            <button data-change="-1" aria-label="Уменьшить количество">−</button>
+            <output aria-live="polite">0</output>
+            <button data-change="1" aria-label="Увеличить количество">+</button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/sneakers-3.jpg" alt="Nike Air Force 1 Carhartt" loading="lazy">
+          <p>Nike</p>
+          <h3>Nike Air Force 1 Carhartt</h3>
+          <p>Легенда уличного стиля</p>
+          <strong>13 990 ₽</strong>
+          <button class="button" data-add="images/sneakers-3.jpg" data-price="13990">В корзину</button>
+          <div class="quantity card-quantity" hidden>
+            <button data-change="-1" aria-label="Уменьшить количество">−</button>
+            <output aria-live="polite">0</output>
+            <button data-change="1" aria-label="Увеличить количество">+</button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/sneakers-4.jpg" alt="Vans Old Skool Burgundy" loading="lazy">
+          <p>Vans</p>
+          <h3>Vans Old Skool Burgundy</h3>
+          <p>Вневременной силуэт</p>
+          <strong>15 490 ₽</strong>
+          <button class="button" data-add="images/sneakers-4.jpg" data-price="15490">В корзину</button>
+          <div class="quantity card-quantity" hidden>
+            <button data-change="-1" aria-label="Уменьшить количество">−</button>
+            <output aria-live="polite">0</output>
+            <button data-change="1" aria-label="Увеличить количество">+</button>
+          </div>
+        </article>
+      </div>
+      <a class="button" href="catalog.html">Весь каталог</a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="index.html">sole®</a>
+    <p>Хорошие кроссовки. Хороший день.</p>
+    <a href="contacts.html">Контакты</a>
+    <p>© SOLE, 2026</p>
+  </footer>
+</body>
+</html>
